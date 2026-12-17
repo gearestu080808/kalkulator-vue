@@ -1,0 +1,30 @@
+<input type="number" id="angka1" placeholder="Angka 1">
+<input type="number" id="angka2" placeholder="Angka 2">
+<select id="operator">
+    <option>+</option>
+    <option>-</option>
+</select>
+<button id="btnHitung">Hitung</button>
+<p>Hasil: <span id="hasil"></span></p>
+<script>
+    const input1 = document.getElementById("angka1");
+    const input2 = document.getElementById("angka2");
+    const operator = document .getElementById("operator");
+    const tombol = document .getElementById("btnHitung");
+    const hasil = document .getElementById("hasil");
+
+
+    tombol.addEventListener("click", function (){
+        const nilai1 = Number(input1.value);
+        const nilai2 = Number(input2.value);
+        const op = operator.value;
+        let total = 0;
+
+        if (op === "+"){
+            total = nilai1 + nilai2;
+        } else if (op === "-"){
+            total = nilai1 - nilai2;
+        } hasil.innerText = total;
+    });
+
+</script>
